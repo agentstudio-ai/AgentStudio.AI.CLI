@@ -1,0 +1,11 @@
+# Code Owners for AgentStudio.AI.CLI
+# These users will be automatically requested for review on all pull requests
+
+# Global code owners
+* @agentstudio-ai @jnhaffey
+
+# Specific file patterns (if needed)
+# /src/ @agentstudio-ai @jnhaffey
+# /tests/ @agentstudio-ai @jnhaffey
+# /docs/ @agentstudio-ai @jnhaffey
+# /.github/ @agentstudio-ai @jnhaffey
