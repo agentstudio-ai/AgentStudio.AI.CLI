@@ -1,8 +1,12 @@
 # AgentStudio.AI.CLI
 
-![AgentStudio.AI Logo](logo-all-small.png)
+![AgentStudio.AI Logo](images/logo-all-small.png)
 
 **Human-Centric AI Agent Orchestration**
+
+[![Version](https://img.shields.io/badge/version-0.2.0--beta-blue.svg)](https://github.com/AgentStudio.AI/AgentStudio.AI.CLI)
+[![.NET](https://img.shields.io/badge/.NET-8.0-purple.svg)](https://dotnet.microsoft.com/download)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 ## Overview
 
@@ -15,6 +19,10 @@ AgentStudio.AI.CLI is the command-line interface for the AgentStudio.AI platform
 - 📊 **Monitoring & Analytics** - Track agent performance and system metrics
 - 🔒 **Security & Compliance** - Enterprise-grade security and access controls
 - 🌐 **Multi-Platform** - Cross-platform support for Windows, macOS, and Linux
+- ⚡ **Rich Console Output** - Beautiful terminal interface with Spectre.Console
+- 📦 **Automatic Package Management** - Smart Core package extraction and download
+- 🔄 **Version Management** - Built-in update checking and version information
+- 🛠️ **Developer Tools** - Comprehensive build, test, and installation scripts
 
 ## Quick Start
 
@@ -26,16 +34,28 @@ AgentStudio.AI.CLI is the command-line interface for the AgentStudio.AI platform
 ### Installation
 
 ```bash
-# Install via .NET CLI (coming soon)
+# Install via .NET CLI
 dotnet tool install -g AgentStudio.AI.CLI
 
-# Or download from releases
-# Visit our releases page for platform-specific installers
+# Or build from source
+git clone https://github.com/AgentStudio.AI/AgentStudio.AI.CLI.git
+cd AgentStudio.AI.CLI
+.\scripts\install-local.ps1  # Windows
+./scripts/install-local.sh   # Linux/macOS
 ```
 
 ### Basic Usage
 
-COMING SOON
+```bash
+# Check version and updates
+agentstudio version
+
+# Initialize a new project
+agentstudio init
+
+# Get help
+agentstudio --help
+```
 
 ## Documentation
 
